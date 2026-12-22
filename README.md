@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/3d-robot-banner.gif" width="100%" alt="Ashutosh Ranjan — 3D animated robot banner" />
+  <img src="assets/banner-3d-scene.gif" width="100%" alt="Ashutosh Ranjan — 3D animated robot banner" />
   <br/>
 
   <a href="https://github.com/Ashutoshranjan195">
@@ -91,7 +91,7 @@ Self-taught software engineer based in **Kolkata, India**, building at the inter
 ---
 
 <div align="center">
-  <img src="assets/3d-robot-footer.gif" width="100%" alt="Let's build together — 3D animated robot" />
+  <img src="assets/banner-3d-scene.gif" width="100%" alt="Let's build together — 3D animated robot" />
 </div>
 
 ---
@@ -205,5 +205,5 @@ Selected merged pull requests:
 <br/>
 
 <div align="center">
-  <img src="assets/3d-robot-footer.gif" width="100%" alt="Let's build together — 3D animated robot" />
+  <img src="assets/banner-3d-scene.gif" width="100%" alt="Let's build together — 3D animated robot" />
 </div>
