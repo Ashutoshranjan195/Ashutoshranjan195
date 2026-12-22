@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:020617&height=210&section=header&text=ASHUTOSH%20RANJAN&fontSize=42&fontColor=38bdf8&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20%7C%20Full-Stack%20%7C%20Rust%20%26%20Soroban&descAlignY=57&descSize=18&descColor=94a3b8" width="100%" />
+  <img src="assets/3d-banner.gif" width="100%" alt="Ashutosh Ranjan — 3D animated banner" />
   <br/>
 
   <a href="https://github.com/Ashutoshranjan195">
