@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/3d-banner.gif" width="100%" alt="Ashutosh Ranjan — 3D animated banner" />
+  <img src="assets/3d-robot-banner.gif" width="100%" alt="Ashutosh Ranjan — 3D animated robot banner" />
   <br/>
 
   <a href="https://github.com/Ashutoshranjan195">
@@ -86,6 +86,12 @@ Self-taught software engineer based in **Kolkata, India**, building at the inter
 
 <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel&theme=dark&perline=5" alt="DevOps" />
 
+</div>
+
+---
+
+<div align="center">
+  <img src="assets/3d-robot-footer.gif" width="100%" alt="Let's build together — 3D animated robot" />
 </div>
 
 ---
@@ -198,4 +204,6 @@ Selected merged pull requests:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:020617&height=120&section=footer&text=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20SHIP%20%E2%80%A2%20REPEAT&fontSize=18&fontColor=38bdf8&animation=fadeIn" width="100%" />
+<div align="center">
+  <img src="assets/3d-robot-footer.gif" width="100%" alt="Let's build together — 3D animated robot" />
+</div>
