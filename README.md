@@ -165,8 +165,6 @@ Selected merged pull requests:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutoshranjan195&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&langs_count=8" width="48%" alt="Top languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Ashutoshranjan195&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" width="70%" alt="GitHub streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashutoshranjan195&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="96%" alt="Contribution graph" />
 </div>
 
 ---
